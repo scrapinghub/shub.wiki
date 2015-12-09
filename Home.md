@@ -1,2 +1,1 @@
-Welcome to the shub wiki!
-
+Sorry, not much to see here yet...

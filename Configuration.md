@@ -39,12 +39,11 @@ apikeys: # populated by shub login in ~/.scrapinghub.yml (shouldn't put them in 
   default: 0bbf4f0f691e0d9378ae00ca7bcf7f0c
   vagrant: a1aeecc4cd52744730b1ea6cd3e8412a
 ```
+
 Notes:
 
-* the final configuration will be compiled from the home and project YAML files, with the *project one taking precedence over the home one*
-* `projects` is simply a mapping from human-friendly names to project ids (similar in this regard to deploy targets in scrapyd) so you can do things like `shub deploy prod` and `shub deploy dev`. Aliases would also work with the `-p` argument 
-* `endpoints` is completely optional and would be mainly to support SH developers using other API endpoints. It would be possible to override a command line option like `shub deploy -E vagrant`
-* `apikeys` should be populated only in `~/.scrapinghub.yml` (although it would work in `scrapinghub.yml` because the format is common and unique. `shub login` and `shub logout` will do the right thing and update `~/.scrapinghub.yml`
+* the final configuration will be compiled by merging the home and project YAML files, with the *project one taking precedence*
+* `projects` is a mapping from human-friendly names to project ids (or endpoints and project ids) so you can do things like `shub deploy prod` and `shub deploy dev`
 
 # Changes to CLI arguments
 

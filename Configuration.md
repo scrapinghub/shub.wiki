@@ -98,6 +98,16 @@ We may also support environment variables using the full YAML configuration path
 
    `SHUB_APIKEYS_DEFAULT`  
 
+# Version
+
+The old `version` parameter from `scrapy.cfg` will be converted to a single `version` parameter in the YAML file. Here are its possible values:
+
+```yaml
+version: AUTO # default. uses GIT or HG depending on whether it detects git or hg repo
+version: GIT  # same as GIT in scrapy.cfg
+version: HG   # same as HG in scrapy.cfg
+```
+
 # Open issues
 
 * `scrapinghub.yml` or `shub.yml` to be consistent with environment variables prefix (`SHUB_`)? 

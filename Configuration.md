@@ -33,6 +33,7 @@ projects:
   dev: 543
   devbox: vagrant/111111
   devbox-kumo: vagrant/1111112
+version: AUTO # default (auto-detects git/hg repo). also supported: GIT, HG
 endpoints: # only used by SH developers
   vagrant: http://vagrant:3333/api
 apikeys: # populated by shub login in ~/.scrapinghub.yml (shouldn't put them in scrapinghub.yml)
@@ -97,16 +98,6 @@ We will deprecate support for `SHUB_APIKEY` but keep it for backwards compatibil
 We may also support environment variables using the full YAML configuration path. For example, to define the api that would be:
 
    `SHUB_APIKEYS_DEFAULT`  
-
-# Version
-
-The old `version` parameter from `scrapy.cfg` will be converted to a single `version` parameter in the YAML file. Here are its possible values:
-
-```yaml
-version: AUTO # default. uses GIT or HG depending on whether it detects git or hg repo
-version: GIT  # same as GIT in scrapy.cfg
-version: HG   # same as HG in scrapy.cfg
-```
 
 # Open issues
 
